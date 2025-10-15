@@ -10,3 +10,7 @@ tar -zcvf ~/backupfile.tar.gz $ANS
 
 echo "Backup completed succesfully to
 ~/backupfile.tar.gz"
+
+echo -e "\n\n RAID Configuration: \n\n" >> $FILENAME.report
+mdam --detail /dev/md0 >>$FILENAME.report
+
